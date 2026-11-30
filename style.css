@@ -2396,3 +2396,233 @@ body.light-mode .reelsave-footer-link {
         padding: 9px 14px;
     }
 }
+
+/* =====================================================
+   31. REELSAVE / FORMFIX PILLS, PROMO CARDS & FOLLOW US UI
+===================================================== */
+
+.reelsave-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    padding: 8px 15px;
+    border-radius: var(--pill);
+
+    background: linear-gradient(135deg, #83A6CE 0%, #C48CB3 100%);
+    border: 1px solid rgba(255, 255, 255, 0.44);
+
+    color: #0B1B32 !important;
+    font-size: 12px;
+    font-weight: 850;
+
+    box-shadow: var(--pill-shadow-mauve), var(--pill-inset);
+    transition: var(--transition);
+}
+
+.reelsave-pill:hover {
+    transform: translateY(-2.5px) scale(1.03);
+    filter: brightness(1.08);
+    box-shadow: 0 12px 26px -4px rgba(196, 140, 179, 0.72), var(--pill-inset);
+}
+
+.tools-promo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+    gap: 16px;
+    margin: 34px 0;
+}
+
+.tool-promo-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+
+    padding: 20px 22px;
+    border-radius: 22px;
+
+    border: 1px solid rgba(229, 201, 215, 0.26);
+    background: linear-gradient(145deg, rgba(38, 65, 94, 0.52), rgba(13, 30, 76, 0.78));
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 14px 34px rgba(4, 10, 24, 0.34),
+        inset 0 1px 1px rgba(255, 255, 255, 0.16);
+    transition: var(--transition);
+}
+
+.tool-promo-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(196, 140, 179, 0.55);
+    box-shadow: 0 18px 38px rgba(196, 140, 179, 0.20);
+}
+
+.tool-promo-info {
+    flex: 1 1 200px;
+}
+
+.tool-promo-info strong {
+    font-size: 1.06rem;
+    color: #ffffff;
+}
+
+.tool-promo-info p {
+    margin: 5px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.tool-promo-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 11px 22px;
+    border-radius: var(--pill);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+
+    background: linear-gradient(135deg, #83A6CE 0%, #C48CB3 100%);
+    color: #0B1B32 !important;
+    font-size: 13px;
+    font-weight: 850;
+
+    box-shadow: var(--pill-shadow-mauve), var(--pill-inset);
+    transition: var(--transition);
+}
+
+.tool-promo-btn:hover {
+    transform: translateY(-2.5px) scale(1.03);
+    filter: brightness(1.07);
+}
+
+/* FOLLOW US 3D GLOSSY SOCIAL BUTTONS */
+
+.follow-us-box {
+    margin-top: 22px;
+    padding: 22px;
+
+    border: 1px solid rgba(229, 201, 215, 0.24);
+    border-radius: 22px;
+
+    background: linear-gradient(145deg, rgba(38, 65, 94, 0.48), rgba(13, 30, 76, 0.76));
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    text-align: center;
+    box-shadow: 0 14px 34px rgba(4, 10, 24, 0.30);
+}
+
+.follow-us-box h3 {
+    font-size: 1.08rem;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.follow-us-box p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    margin-bottom: 16px;
+}
+
+.social-pills-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.social-pill {
+    position: relative;
+    overflow: hidden;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 12px 22px;
+    border-radius: var(--pill);
+    border: 1px solid rgba(255, 255, 255, 0.38);
+
+    font-size: 13px;
+    font-weight: 850;
+    color: #ffffff !important;
+
+    box-shadow: var(--pill-inset);
+    transition: var(--transition);
+}
+
+.social-pill svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.social-pill.ig-pill {
+    background: linear-gradient(135deg, #C48CB3 0%, #83A6CE 100%);
+    color: #0B1B32 !important;
+    box-shadow:
+        0 10px 24px -5px rgba(196, 140, 179, 0.62),
+        var(--pill-inset);
+}
+
+.social-pill.yt-pill {
+    background: linear-gradient(135deg, #0D1E4C 0%, #C48CB3 100%);
+    color: #ffffff !important;
+    box-shadow:
+        0 10px 24px -5px rgba(196, 140, 179, 0.48),
+        var(--pill-inset);
+}
+
+.social-pill.wa-pill {
+    background: linear-gradient(135deg, #26415E 0%, #83A6CE 100%);
+    color: #ffffff !important;
+    box-shadow:
+        0 10px 24px -5px rgba(131, 166, 206, 0.56),
+        var(--pill-inset);
+}
+
+.social-pill:hover {
+    transform: translateY(-3.5px) scale(1.03);
+    filter: brightness(1.08);
+}
+
+.social-pill:active {
+    transform: translateY(0) scale(0.96);
+}
+
+/* LIGHT MODE OVERRIDES FOR PROMO & FOLLOW US */
+
+body.light-mode .tool-promo-card,
+body.light-mode .follow-us-box {
+    background: rgba(255, 255, 255, 0.72);
+    border-color: rgba(255, 255, 255, 0.90);
+    box-shadow:
+        0 14px 36px rgba(13, 30, 76, 0.08),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.92);
+}
+
+body.light-mode .tool-promo-info strong,
+body.light-mode .follow-us-box h3 {
+    color: #0D1E4C;
+}
+
+body.light-mode .tool-promo-info p,
+body.light-mode .follow-us-box p {
+    color: #354c6e;
+}
+
+@media (max-width: 650px) {
+    .social-pill {
+        width: 100%;
+        padding: 13px 18px;
+    }
+
+    .tool-promo-btn {
+        width: 100%;
+    }
+}
