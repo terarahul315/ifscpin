@@ -1,4 +1,4 @@
-const CACHE_NAME = "ifscpin-v2";
+const CACHE_NAME = "ifscpin-v3";
 const ASSETS = [
   "/",
   "/index.html",
