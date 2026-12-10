@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.pages.ifscpin.twa",
+        "sha256_cert_fingerprints": ["5D:66:6A:FF:E2:D5:CD:3E:8B:6C:E9:AF:CE:D4:62:A0:DA:FA:9D:86:58:E8:D1:EA:96:36:20:C4:7E:A8:7D:0E"]
+      }
+    }]
